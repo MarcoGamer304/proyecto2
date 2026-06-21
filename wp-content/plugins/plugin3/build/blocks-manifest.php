@@ -6,7 +6,7 @@ return array(
 		'apiVersion' => 3,
 		'name' => 'create-block/plugin3',
 		'version' => '0.1.0',
-		'title' => 'Plugin3',
+		'title' => 'Materiales',
 		'category' => 'widgets',
 		'icon' => 'smiley',
 		'description' => 'Example block scaffolded with Create Block tool.',

@@ -1,13 +1,13 @@
 <?php
 /**
- * Plugin Name:       Plugin3 - Calculadora Avanzada
- * Description:       Calculadora avanzada de materiales y presupuesto para Gutenberg.
+ * Plugin Name:       Calculadora Avanzada
+ * Description:       Calculadora avanzada de materiales y presupuesto.
  * Version:           1.0.0
  * Requires at least: 6.8
  * Requires PHP:      7.4
- * Author:            Tu Nombre
+ * Author:            Justin
  * License:           GPL-2.0-or-later
- * Text Domain:       plugin3
+ * Text Domain:       materiales
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
