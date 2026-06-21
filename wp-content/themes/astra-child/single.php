@@ -21,14 +21,11 @@ get_header(); ?>
 <?php } ?>
 
 	<div id="primary" <?php astra_primary_class(); ?>>
-aaaaaaaaaaaaaaa
-		<?php astra_primary_content_top(); ?>
-
-		<?php astra_content_loop(); ?>
-
-		<?php astra_primary_content_bottom(); ?>
-
-	</div><!-- #primary -->
+		<div class="banner">
+				<h1><?php the_title(); ?></h1>
+		</div>
+		<?php the_content(); ?>
+	</div>
 
 <?php if ( astra_page_layout() === 'right-sidebar' ) { ?>
 
